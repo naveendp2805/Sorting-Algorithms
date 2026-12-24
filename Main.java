@@ -8,6 +8,7 @@ public class Main {
 
         System.out.println("===== SORTING ALGORITHMS =====");
         System.out.println("1. Bubble Sort");
+        System.out.println("2. Selection Sort");
 
         System.out.print("\nChoose Sorting Algorithm: ");
         int choice = sc.nextInt();
@@ -39,6 +40,18 @@ public class Main {
                 System.out.println("\nAlgorithm: Bubble Sort");
                 displayComplexity(
                         "O(n)",
+                        "O(n^2)",
+                        "O(n^2)",
+                        "O(1)"
+                );
+                break;
+
+            case 2:
+                SelectionSort.selectionSort(arr, n);
+
+                System.out.println("\nAlgorithm: Selection Sort");
+                displayComplexity(
+                        "O(n^2)",
                         "O(n^2)",
                         "O(n^2)",
                         "O(1)"
