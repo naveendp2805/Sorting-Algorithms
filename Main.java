@@ -15,19 +15,20 @@ public class Main {
             System.out.println("2. Selection Sort");
             System.out.println("3. Insertion Sort");
             System.out.println("4. Merge Sort");
-            System.out.println("5. Exit");
+            System.out.println("5. Quick Sort");
+            System.out.println("6. Exit");
 
             System.out.print("\nChoose Sorting Algorithm: ");
             int choice = sc.nextInt();
 
             //Exit
-            if(choice == 5) {
+            if(choice == 6) {
                 System.out.println("Exiting....");
                 break;
             }
 
             //Invalid Option
-            if(choice < 1 || choice > 4) {
+            if(choice < 1 || choice > 5) {
                 System.out.println("Invalid choice!");
                 continue;
             }
@@ -120,6 +121,19 @@ public class Main {
                             "O(n log n)",
                             "O(n log n)",
                             "O(n)"
+                    );
+                    break;
+
+                case 5:
+                    QuickSort.quickSort(arr, 0, n-1);
+
+                    System.out.println("\nAlgorithm: Quick Sort");
+
+                    displayComplexity(
+                            "O(n log n)",
+                            "O(n log n)",
+                            "O(n^2)",
+                            "O(log n) average, O(n) worst"
                     );
                     break;
 

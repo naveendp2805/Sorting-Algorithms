@@ -13,7 +13,7 @@ public class MergeSort {
         merge(arr, left, mid, right);
     }
 
-    public static void merge(int[] arr, int left, int mid, int right) {
+    private static void merge(int[] arr, int left, int mid, int right) {
 
         int[] temp = new int[right - left + 1];
 
