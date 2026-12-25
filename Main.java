@@ -16,19 +16,20 @@ public class Main {
             System.out.println("3. Insertion Sort");
             System.out.println("4. Merge Sort");
             System.out.println("5. Quick Sort");
-            System.out.println("6. Exit");
+            System.out.println("6: Heap Sort");
+            System.out.println("7. Exit");
 
             System.out.print("\nChoose Sorting Algorithm: ");
             int choice = sc.nextInt();
 
             //Exit
-            if(choice == 6) {
+            if(choice == 7) {
                 System.out.println("Exiting....");
                 break;
             }
 
             //Invalid Option
-            if(choice < 1 || choice > 5) {
+            if(choice < 1 || choice > 6) {
                 System.out.println("Invalid choice!");
                 continue;
             }
@@ -134,6 +135,19 @@ public class Main {
                             "O(n log n)",
                             "O(n^2)",
                             "O(log n) average, O(n) worst"
+                    );
+                    break;
+
+                case 6:
+                    HeapSort.heapSort(arr, n);
+
+                    System.out.println("\nAlgorithm: Heap Sort");
+
+                    displayComplexity(
+                            "O(n log n)",
+                            "O(n log n)",
+                            "O(n log n)",
+                            "O(log n)"
                     );
                     break;
 
